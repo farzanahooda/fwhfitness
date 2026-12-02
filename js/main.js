@@ -285,6 +285,11 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // Testimonials - edit this list to add, remove or swap out reviews.
 const testimonials = [
   {
+    quote: "In just 12 weeks, I've lost weight, my energy levels have improved immensely and I'm finally sleeping through the night. I didn't just lose weight - I got my energy, strength and confidence back",
+    name: "Fatima Panjwani",
+    slug: "fatima-panjwani",
+  },
+  {
     quote: "Even though I'm a doctor and I advise people every day, I needed guidance myself. My weight has come down, I'm sleeping much better and I feel more energised, more organised, and like I have a plan",
     name: "Huda, GP, Doha",
     slug: "huda",
@@ -328,11 +333,6 @@ const testimonials = [
     quote: "A constant font of knowledge on all things health, wellbeing and nutrition - the kindest, most nurturing and genuine person one could ever wish to meet.",
     name: "Rebecca Payne-Shelley",
     slug: "rebecca-payne-shelley",
-  },
-  {
-    quote: "Simply delightful in every way. The food was delicious, the energy was warm and welcoming, and I've left with an abundance of knowledge for my diet and lifestyle.",
-    name: "Lisa Maniatis",
-    slug: "lisa-maniatis",
   },
   {
     quote: "If you're looking for a trainer who truly cares about your well-being and provides comprehensive, compassionate guidance, and a programme that truly works, this is the one. Thank you Farzana for everything you've done so far and continue to do for me, you're a star",
