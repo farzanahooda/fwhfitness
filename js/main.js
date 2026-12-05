@@ -285,6 +285,16 @@ if (yearEl) yearEl.textContent = new Date().getFullYear();
 // Testimonials - edit this list to add, remove or swap out reviews.
 const testimonials = [
   {
+    quote: "In just 12 weeks, I've lost weight, my energy levels have improved immensely and I'm finally sleeping through the night. I didn't just lose weight - I got my energy, strength and confidence back",
+    name: "Fatima Panjwani",
+    slug: "fatima-panjwani",
+  },
+  {
+    quote: "Even though I'm a doctor and I advise people every day, I needed guidance myself. My weight has come down, I'm sleeping much better and I feel more energised, more organised, and like I have a plan",
+    name: "Huda, GP, Doha",
+    slug: "huda",
+  },
+  {
     quote: "Farzana is more than just an amazing, inspirational trainer - she's been my nutritionist, life coach, therapist and cheerleader. The best investment ever.",
     name: "Liz Burchett",
     slug: "liz-burchett",
